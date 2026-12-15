@@ -698,3 +698,16 @@ p {
     font-weight: normal;
 
 }
+
+.row.justify-center {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.row.justify-center:before,
+.row.justify-center:after {
+    display: none; 
+}
+.row.justify-center > .team-member {
+    float: none;
+}
