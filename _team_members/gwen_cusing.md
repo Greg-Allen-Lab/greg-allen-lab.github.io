@@ -2,7 +2,7 @@
 name: "Gwen Cusing"
 image: "/static/img/team/Gwen_Cusing.jpg"
 title: "BMS Graduate Student (joint with Julia Carnevale)"
-weight: 4
+weight: 5
 layout: team_member
 ---
 I grew up in the Bay Area and earned my B.S. in Biology from Northeastern University in 
