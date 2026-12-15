@@ -2,7 +2,7 @@
 name: "Ian Li"
 image: "/static/img/team/ian_li.jpg"
 title: "Assistant Specialist"
-weight: 5
+weight: 6
 layout: team_member
 
 ---
