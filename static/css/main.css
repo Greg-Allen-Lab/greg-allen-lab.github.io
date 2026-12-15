@@ -712,3 +712,28 @@ p {
     float: none;
     margin-left: 0;
 }
+
+/* ===== Light theme ===== */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #E6F1FB;   /* A 方案改成 #F4F7FA */
+  --ink: #052049;       /* A 方案改成 #0D1B1E */
+  --accent: #0067B2;
+}
+.navbar { background: var(--bg) !important; border-bottom: 1px solid #E1E6EA !important; }
+.navbar a, .navbar-brand, .navbar .atsign, .navbar li a { color: var(--ink) !important; }
+.navbar img { filter: brightness(0); }   /* UCSF logo 原本是白色的，不加这行会看不见 */
+
+.full-page-jumbotron, .jumbotron, .top-wrap { background: var(--bg-soft) !important; }
+.jumbotron h1, .jumbotron h2, .jumbotron h3, .jumbotron-text { color: var(--ink) !important; }
+.jumbotron hr { background: var(--ink) !important; border-color: var(--ink) !important; }
+
+.section-research, .section-team { background: var(--bg) !important; color: var(--ink) !important; }
+.research-box { color: var(--ink) !important; }
+.box { background: var(--accent) !important; }          /* Research 方框的标题条 */
+.box-content { background: var(--bg-soft) !important; color: var(--ink) !important; }
+
+.section-partners { background: var(--bg-soft) !important; color: var(--ink) !important; }
+.section-partners .logo img { filter: brightness(0) opacity(.75); }  /* 合作方 logo 原本是白色的 */
+
+.footer-section { background: var(--ink) !important; color: #fff !important; }
