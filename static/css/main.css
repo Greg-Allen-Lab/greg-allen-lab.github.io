@@ -728,7 +728,7 @@ p {
 .jumbotron h1, .jumbotron h2, .jumbotron h3, .jumbotron-text { color: var(--ink) !important; }
 .jumbotron hr { background: var(--ink) !important; border-color: var(--ink) !important; }
 
-.section-research, .section-team { background: var(--bg) !important; color: var(--ink) !important; }
+.section-research { background: var(--bg) !important; color: var(--ink) !important; }
 .research-box { color: var(--ink) !important; }
 .box { background: var(--accent) !important; }          /* Research 方框的标题条 */
 .box-content { background: var(--bg-soft) !important; color: var(--ink) !important; }
