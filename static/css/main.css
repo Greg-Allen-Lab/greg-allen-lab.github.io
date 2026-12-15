@@ -733,7 +733,4 @@ p {
 .box { background: var(--accent) !important; }          /* Research 方框的标题条 */
 .box-content { background: var(--bg-soft) !important; color: var(--ink) !important; }
 
-.section-partners { background: var(--bg-soft) !important; color: var(--ink) !important; }
-.section-partners .logo img { filter: brightness(0) opacity(.75); }  /* 合作方 logo 原本是白色的 */
-
 .footer-section { background: var(--ink) !important; color: #fff !important; }
