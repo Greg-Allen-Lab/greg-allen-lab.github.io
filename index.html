@@ -17,102 +17,87 @@ layout: minimal
 
 <div class="section-research section" id="research">
 
-    <div class="container scroll-container">
-        <h1>Our Research</h1>
-        <p>We apply a ground-up systems biology perspective to rationally design engineered cells to tackle the most challenging diseases we face in the clinic.</p>
-        <!-- <div class="row"> -->
-        <!-- Left Column -->
-        <div class="col-md-6 research-box box-left">
-            <div class="col-md-12">
-                <!-- Content for left column boxes -->
+    <div class="container">
+        <h1 class="fade-in">Our Research</h1>
+        <p class="research-intro fade-in">We apply a ground-up systems biology perspective to rationally design engineered cells to tackle the most challenging diseases we face in the clinic.</p>
+
+        <div class="research-tabs fade-in" role="tablist">
+            <button class="research-tab active" role="tab" data-tab="1"><span class="tab-num">1</span>Multicellular therapeutics</button>
+            <button class="research-tab" role="tab" data-tab="2"><span class="tab-num">2</span>Artificial genetic circuitry</button>
+            <button class="research-tab" role="tab" data-tab="3"><span class="tab-num">3</span>Synthetic cytokine circuits</button>
+            <button class="research-tab" role="tab" data-tab="4"><span class="tab-num">4</span>Synthetic signaling scaffolds</button>
+        </div>
+
+        <div class="research-panels fade-in">
+            <div class="research-panel active" data-panel="1">
                 <div class="box">
                     <div class="box-header">
                         <div class="number-circle">1</div>
-                        <h3>Expanding the boundaries of immunology with <span style="color:#FF788F">multicellular
-                                therapeutics.</span></h3>
+                        <h3>Expanding the boundaries of immunology with <span class="hl">multicellular therapeutics.</span></h3>
                     </div>
                     <div class="box-content">
-                        <img src="static/img/multicellular_therapeutics.svg" alt="Immune Cell" class="img-responsive">
-                        <!-- Add icons/images here -->
-
+                        <img src="static/img/multicellular_therapeutics.svg" alt="Multicellular therapeutics" class="img-responsive">
                     </div>
-                </div>
-                <div class="box">
-                    <div class="box-header">
-
-                        <div class="number-circle">3</div>
-                        <h3>Reprogramming immune communication with <span style="color:#FF788F">synthetic cytokine
-                                circuits.</span></h3>
-                    </div>
-                    <div class="box-content">
-                        <img src="static/img/synthetic_cytokine_circuits.svg" alt="Immune Cell" class="img-responsive">
-                        <!-- Add icons/images here -->
-
-                    </div>
-
                 </div>
             </div>
-        </div>
 
-        <!-- Right Column -->
-        <div class="col-md-6 research-box box-right">
-            <div class="col-md-12">
-
-                <!-- Content for right column boxes -->
+            <div class="research-panel" data-panel="2">
                 <div class="box">
                     <div class="box-header">
-
                         <div class="number-circle">2</div>
-                        <h3>Engineering controllable responses with <span style="color:#FF788F">artificial genetic
-                                circuitry.</span></h3>
+                        <h3>Engineering controllable responses with <span class="hl">artificial genetic circuitry.</span></h3>
                     </div>
                     <div class="box-content">
-                        <p><!-- Description here --></p>
-                        <!-- Add icons/images here -->
-                        <img src="static/img/artificial_genetic_circuitry.svg" alt="Immune Cell" class="img-responsive">
-
+                        <img src="static/img/artificial_genetic_circuitry.svg" alt="Artificial genetic circuitry" class="img-responsive">
                     </div>
-
-                </div>
-                <div class="box">
-                    <div class="box-header">
-
-                        <div class="number-circle">4</div>
-                        <h3>Developing <span style="color:#FF788F">synthetic signaling scaffolds</span> to rewire immune phenotypes.</h3>
-                    </div>
-                    <div class="box-content">
-                        <img src="static/img/synthetic_signaling_scaffolds.svg" alt="Immune Cell" class="img-responsive">
-                        <!-- Add icons/images here -->
-
-                    </div>
-
-
                 </div>
             </div>
-            <!-- </div> -->
+
+            <div class="research-panel" data-panel="3">
+                <div class="box">
+                    <div class="box-header">
+                        <div class="number-circle">3</div>
+                        <h3>Reprogramming immune communication with <span class="hl">synthetic cytokine circuits.</span></h3>
+                    </div>
+                    <div class="box-content">
+                        <img src="static/img/synthetic_cytokine_circuits.svg" alt="Synthetic cytokine circuits" class="img-responsive">
+                    </div>
+                </div>
+            </div>
+
+            <div class="research-panel" data-panel="4">
+                <div class="box">
+                    <div class="box-header">
+                        <div class="number-circle">4</div>
+                        <h3>Developing <span class="hl">synthetic signaling scaffolds</span> to rewire immune phenotypes.</h3>
+                    </div>
+                    <div class="box-content">
+                        <img src="static/img/synthetic_signaling_scaffolds.svg" alt="Synthetic signaling scaffolds" class="img-responsive">
+                    </div>
+                </div>
+            </div>
         </div>
 
     </div>
 </div>
 <div class="section-team section" id="team">
     <div class="container">
-        <div class="team-content">
-
-            <h1>Our Team</h1>
-            <!-- <div class="row"> -->
-            <!-- <div class="col-sm-4 ucsf_bg">
-                
+        <div class="team-split">
+            <div class="team-photo fade-in">
+                <!-- 换成 lab 合照：把照片上传到 static/img/lab_photo.jpg，再把下面的 src 改成 static/img/lab_photo.jpg -->
+                <img src="static/img/ucsf_parnassus.jpeg" alt="Allen Lab">
             </div>
-            <div class="col-sm-8"> -->
+            <div class="team-text fade-in">
+                <h1>Our Team</h1>
+                <p>The Allen Lab is a team of scientists, engineers, and clinicians working together to cure cancer.</p>
                 <p>We are recruiting motivated students, postdocs, and technicians to join our team. Send inquiries to greg.allen[at]ucsf.edu.</p>
-                <a role="button" class="btn btn-primary btn-contact btn-lg" href="/contact/" target="_blank">Contact Us</a>
-
-            <!-- </div> -->
-    
+                <div class="team-buttons">
+                    <a class="btn btn-team" href="/team/">Meet the team</a>
+                    <a class="btn btn-team btn-team-outline" href="/contact/">Contact us</a>
+                </div>
+            </div>
         </div>
     </div>
-    </div>
-
 </div>
 <div class="section-partners section" id="partners">
     <div class="container">
@@ -132,3 +117,34 @@ layout: minimal
 
     </div>
 </div>
+
+<script>
+(function () {
+    // Research tabs
+    var tabs = document.querySelectorAll('.research-tab');
+    var panels = document.querySelectorAll('.research-panel');
+    tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+            var n = tab.getAttribute('data-tab');
+            tabs.forEach(function (t) { t.classList.toggle('active', t === tab); });
+            panels.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-panel') === n); });
+        });
+    });
+
+    // Fade in on scroll
+    var items = document.querySelectorAll('.fade-in');
+    if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('visible'); });
+        return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+        });
+    }, { threshold: 0.15 });
+    items.forEach(function (el, i) {
+        el.style.transitionDelay = (i % 4) * 0.08 + 's';
+        io.observe(el);
+    });
+})();
+</script>
