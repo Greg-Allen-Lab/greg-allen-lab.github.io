@@ -825,3 +825,43 @@ p {
 
 /* ===== Our Partners: deep blue ===== */
 .section-partners { background-color: #0B2D5B !important; }
+
+/* ===== Background: soft gradient + floating cells (hero and research) ===== */
+.full-page-jumbotron,
+.section-research {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(0,103,178,.22), transparent 40%),
+        radial-gradient(circle at 85% 75%, rgba(255,120,143,.22), transparent 45%),
+        radial-gradient(circle at 70% 15%, rgba(29,158,117,.15), transparent 35%),
+        #F5F9FD !important;
+    position: relative;
+    overflow: hidden;
+}
+.section-research {
+    background:
+        radial-gradient(circle at 90% 10%, rgba(29,158,117,.14), transparent 35%),
+        radial-gradient(circle at 8% 50%, rgba(0,103,178,.16), transparent 40%),
+        radial-gradient(circle at 92% 90%, rgba(255,120,143,.18), transparent 40%),
+        #F5F9FD !important;
+}
+.section-research > .container { z-index: 1; }
+.cell-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.full-page-jumbotron .cell-bg { z-index: -1; }
+.cell-bg span {
+    position: absolute;
+    border-radius: 50%;
+    border: 3px solid currentColor;
+    opacity: .5;
+    animation: drift 18s ease-in-out infinite alternate;
+}
+.cell-bg span::after {           /* 细胞核 */
+    content: "";
+    position: absolute;
+    width: 38%; height: 38%; left: 30%; top: 28%;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: .35;
+}
+@keyframes drift { to { transform: translate(40px, -30px); } }
+@media (prefers-reduced-motion: reduce) { .cell-bg span { animation: none; } }
+@media (max-width: 767px) { .section-research .cell-bg { display: none; } }
