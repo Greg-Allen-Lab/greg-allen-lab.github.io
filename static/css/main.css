@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
@@ -894,16 +895,6 @@ p {
     transition: transform .25s, box-shadow .25s;
 }
 .research-figure:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(5, 32, 73, .15); }
-.research-label {
-    width: 40px; height: 40px; line-height: 40px;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
-    text-align: center;
-    font-weight: 700;
-    font-size: 20px;
-    margin-bottom: 8px;
-}
 .research-page .hl-text { color: var(--accent); }
 .research-jump { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0; }
 .research-jump a {
@@ -931,3 +922,24 @@ p {
     .research-row, .research-row-reverse { flex-direction: column; }
     .research-figure { margin-bottom: 20px; }
 }
+
+/* ===== Research page typography ===== */
+.research-page,
+.research-page p,
+.research-page h2 { font-family: 'IBM Plex Sans', sans-serif; }
+.research-page h2 { font-size: 22px; font-weight: 600; line-height: 1.35; margin-top: 0; }
+.research-page p { font-size: 16px; line-height: 1.65; }
+.research-page p b { font-weight: 600; }
+
+/* ===== Page banners (Research / Team / Papers / Contact / member pages): gradient + floating cells ===== */
+.partial-height-jumbotron {
+    background:
+        radial-gradient(circle at 12% 25%, rgba(0,103,178,.22), transparent 40%),
+        radial-gradient(circle at 88% 80%, rgba(255,120,143,.22), transparent 45%),
+        radial-gradient(circle at 65% 10%, rgba(29,158,117,.15), transparent 35%),
+        #F5F9FD !important;
+    background-attachment: scroll !important;
+    position: relative;
+    overflow: hidden;
+}
+.partial-height-jumbotron > .container { z-index: 1; }
