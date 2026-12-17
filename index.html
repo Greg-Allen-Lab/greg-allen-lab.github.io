@@ -116,8 +116,10 @@ layout: minimal
     <div class="container">
         <div class="team-split">
             <div class="team-photo fade-in">
-                <!-- 换成 lab 合照：把照片上传到 static/img/lab_photo.jpg，再把下面的 src 改成 static/img/lab_photo.jpg -->
-                <img src="static/img/ucsf_parnassus.jpeg" alt="Allen Lab">
+                <div class="photo-fader">
+                    <img src="static/img/lab_photo_1.jpg" alt="Allen Lab group photo" class="active">
+                    <img src="static/img/lab_photo_2.jpg" alt="Allen Lab group photo">
+                </div>
             </div>
             <div class="team-text fade-in">
                 <h1>Our Team</h1>
@@ -164,6 +166,17 @@ layout: minimal
             panels.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-panel') === n); });
         });
     });
+
+    // Lab photos: cross-fade every 5 seconds
+    var photos = document.querySelectorAll('.photo-fader img');
+    if (photos.length > 1) {
+        var cur = 0;
+        setInterval(function () {
+            photos[cur].classList.remove('active');
+            cur = (cur + 1) % photos.length;
+            photos[cur].classList.add('active');
+        }, 5000);
+    }
 
     // Fade in on scroll
     var items = document.querySelectorAll('.fade-in');
