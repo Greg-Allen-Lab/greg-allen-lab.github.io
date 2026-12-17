@@ -12,14 +12,14 @@ top_content: |
 
 <br>
 
-<h2>Contact the Allen Lab</h2>
-<p>We currently have positions available for graduate students, and post-doctoral scholars. Please send inquiries to greg.allen [at] ucsf.edu</p>
+<h2>Join the Allen Lab</h2>
+<p>We are looking for curious, driven graduate students, postdocs, and staff scientists who want to help build the next generation of engineered immune cell therapies. If you are interested in joining us, please email a cover letter and your CV to <a class="email-link" data-user="greg.allen" data-domain="ucsf.edu">greg.allen [at] ucsf.edu</a>.</p>
 
 <div class="row">
 
     <div class="col-md-6">
         <h2>Email</h2>
-        <p>greg.allen[at]ucsf.edu</p>
+        <p><a class="email-link" data-user="greg.allen" data-domain="ucsf.edu">greg.allen [at] ucsf.edu</a></p>
     </div>
     <!-- <div class="col-md-4">
         <h2>Phone</h2>
@@ -33,3 +33,12 @@ top_content: |
     </div>
 
 </div>
+
+<script>
+// 邮箱在浏览器里才拼出来：访客看到可点击的正常邮箱，网页源代码里没有完整地址
+document.querySelectorAll('.email-link').forEach(function (a) {
+    var addr = a.getAttribute('data-user') + '@' + a.getAttribute('data-domain');
+    a.href = 'mailto:' + addr;
+    a.textContent = addr;
+});
+</script>
